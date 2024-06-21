@@ -1,0 +1,1 @@
+Cash is the first stat in the game, it is used to buy multiplier, and to upgrade your rank.
